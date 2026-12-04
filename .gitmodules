@@ -1,0 +1,3 @@
+[submodule ".aml/core"]
+	path = .aml/core
+	url = https://github.com/claudemircasa/AIDD-Markdown-Language.git

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiago Mota de Oliveira</title>
+<meta name="description" content="Tiago Mota de Oliveira, doutor em Ciência da Computação (UFPR), CEO e sócio da Governor. Pesquisa em IA, teste de software, computação afetiva e sistemas vestíveis.">
+<meta name="theme-color" content="#000">
+<meta property="og:title" content="Tiago Mota de Oliveira, sempre maior ou igual">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--muted:#b8b8b8;--line:#333;--past:#8c8c8c;--acc:#ffa800}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Poppins,Arial,sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(28px,3.6vw,48px);line-height:1.12;max-width:20em}
+h2{font-size:clamp(26px,3vw,40px);line-height:1.12;margin-bottom:24px}
+h3{font-size:19px;line-height:1.3}
+p{margin:0}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.muted{color:var(--muted)}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin-bottom:14px;display:block}
+.stripe{height:6px;background:linear-gradient(90deg,#04f 0 20%,#00b359 20% 40%,#ffa800 40% 60%,#fa0064 60% 80%,#6818f8 80%)}
+header.top{padding:22px max(5vw,16px);border-bottom:1px solid var(--line)}
+header.top .in{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header.top b{font-size:18px}
+.mark{display:inline-flex;gap:3px;align-items:flex-end;height:22px;vertical-align:middle;margin-right:8px}
+.mark i{display:block;width:5px;border-radius:1px}
+.gov{text-decoration:none;font-weight:600;display:inline-flex;align-items:center}
+.gov:hover{color:var(--acc)}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:46em;margin-top:22px}
+.degrees{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.deg{border:1px solid var(--line);padding:28px;position:relative;overflow:hidden}
+.deg::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px}
+.deg.phd::before{background:#04f}.deg.msc::before{background:#00b359}
+.deg .lvl{font-size:clamp(30px,3.4vw,44px);font-weight:600;line-height:1}
+.deg .yr{color:var(--muted);font-size:14px;margin:8px 0 18px}
+.deg h3{font-size:18px;margin-bottom:14px}
+.deg dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:14px}
+.deg dt{color:var(--muted)}.deg dd{margin:0}
+.deg .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tag{font-size:12px;border:1px solid var(--line);padding:3px 9px;border-radius:99px;color:var(--muted)}
+.also{margin-top:20px;font-size:14px;color:var(--muted)}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.line{background:var(--bg);padding:26px;display:flex;flex-direction:column;gap:10px}
+.line .st{font-size:12px;color:var(--acc);text-transform:uppercase;letter-spacing:.08em}
+.line h3{font-size:17px}
+.line p{font-size:14px;color:var(--muted)}
+.line .v{margin-top:auto;font-size:13px;padding-top:8px}
+.lab{--bg:#fff;--ink:#000;--muted:#555;--line:#d4d4d4;background:#fff;color:#000}
+.lab a:focus-visible{outline-color:#04f}
+.lab .in.two{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:18px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list a{text-decoration:none}
+.list a:hover h3{color:#04f;text-decoration:underline}
+.list p{color:var(--muted);font-size:14px;margin-top:4px}
+.role{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;margin-left:6px;vertical-align:middle;border-radius:2px}
+.role.main{background:#04f;color:#fff}.role.co{background:#e6e6e6;color:#333}
+.sub{font-size:15px;font-weight:600;margin:34px 0 4px}
+.code{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:0}
+.stats dd{margin:0;font-size:clamp(34px,4vw,48px);font-weight:600;line-height:1}
+.stats dt{color:var(--muted);font-size:14px;margin-top:6px}
+.stats div{display:flex;flex-direction:column-reverse}
+.fig{position:relative;height:220px;border-bottom:1px solid var(--line)}
+canvas{width:100%;height:100%;display:block}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#000;font-size:13px;padding:4px 8px;white-space:nowrap;display:none}
+.bars{list-style:none;padding:0;margin:28px 0 0}
+.bars li{display:grid;grid-template-columns:150px 1fr 30px;align-items:center;gap:12px;font-size:14px;padding:5px 0}
+.bars .b{display:flex;gap:3px}
+.bars .b i{width:18px;height:14px;background:#fff;transform-origin:left;animation:g .6s ease both}
+@keyframes g{from{transform:scaleX(0)}}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:0 72px}
+.projects li{padding:16px 0;border-top:1px solid var(--line);list-style:none}
+.projects{padding:0;margin:0}
+.projects p{font-size:14px;color:var(--muted);margin-top:4px}
+footer{padding:48px max(5vw,16px)}
+footer .in{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{text-decoration:none;color:var(--muted)}footer nav a:hover{color:var(--ink)}
+@media (max-width:860px){.degrees,.lab .in.two,.code,.projects{grid-template-columns:1fr}.lines{grid-template-columns:1fr}}
+@media (max-width:600px){.bars li{grid-template-columns:110px 1fr 24px}.deg{padding:22px}}
+@media (prefers-reduced-motion:reduce){.bars .b i{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="in">
+  <div><b>Tiago Mota de Oliveira</b><br><span class="muted">Doutor em Ciência da Computação · CEO e sócio da Governor</span></div>
+  <a class="gov" href="https://www.governor.ltd" aria-label="Governor"><span class="mark" aria-hidden="true"><i style="height:22px;background:#04f"></i><i style="height:17px;background:#00b359"></i><i style="height:12px;background:#ffa800"></i><i style="height:17px;background:#fa0064"></i><i style="height:22px;background:#6818f8"></i></span>governor.ltd</a>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <span class="kicker">Universidade Federal do Paraná · Programa de Pós-Graduação em Informática</span>
+  <h1>Doutor em Ciência da Computação. Pesquiso inteligência artificial que se pode medir, testar e confiar.</h1>
+  <p class="lead">Trabalho com aprendizado de máquina, visão computacional, interação humano-computador e engenharia de software, com ênfase na avaliação e na confiabilidade de sistemas inteligentes. Junto com Claudemir Casa, sou CEO e sócio da Governor.</p>
+
+  <div class="degrees">
+    <article class="deg phd">
+      <div class="lvl">Doutorado</div>
+      <div class="yr">2021 – 2026 · Informática, UFPR · linha de Inteligência Computacional</div>
+      <h3>Inovação Tecnológica no Aprendizado de Veículos Automotores: uma abordagem com smartwatches para mitigação do estresse e ansiedade em futuros condutores</h3>
+      <dl><dt>Orientador</dt><dd>Prof. Dr. Luciano Silva</dd><dt>Título</dt><dd>Doutor em Ciência da Computação, 24/08/2026</dd><dt>Bolsa</dt><dd>CAPES</dd></dl>
+      <div class="tags"><span class="tag">Tecnologias vestíveis</span><span class="tag">Smartwatch / WearOS</span><span class="tag">Estresse e ansiedade</span><span class="tag">Sinais fisiológicos</span></div>
+    </article>
+    <article class="deg msc">
+      <div class="lvl">Mestrado</div>
+      <div class="yr">2018 – 2021 · Informática, UFPR</div>
+      <h3>Bateria de Avaliação Computadorizada de Reconhecimentos de Emoções (BACRE-I) e a utilização em escolares</h3>
+      <dl><dt>Orientadora</dt><dd>Profa. Dra. Olga Regina Pereira Bellon</dd><dt>Título</dt><dd>Mestre em Informática, 2021</dd><dt>Produto</dt><dd>Software BACRE-I (2019)</dd></dl>
+      <div class="tags"><span class="tag">Reconhecimento de emoções</span><span class="tag">Rastreamento ocular</span><span class="tag">Cognição social</span><span class="tag">Neuropsicologia</span></div>
+    </article>
+  </div>
+  <p class="also">Graduações: Tecnologias da Informação e Comunicação, UFSC (2013 – 2016) · Análise e Desenvolvimento de Sistemas, UNIP (2010 – 2012).</p>
+</div></section>
+
+<div class="stripe"></div>
+
+<section class="band"><div class="in">
+  <span class="kicker">Em fase de publicação</span>
+  <h2>Linhas de pesquisa em andamento</h2>
+  <div class="lines">
+    <article class="line"><span class="st">Em revisão · periódico</span><h3>Geração de testes orientada a cobertura com Q-learning</h3><p>Coverage-driven test generation for reactive control software with Q-learning: um estudo controlado em controladores de automação predial.</p><span class="v">Advances in Engineering Software</span></article>
+    <article class="line"><span class="st">Em preparação · NFM 2027</span><h3>Statecharts SCXML: histórico e regiões paralelas</h3><p>History as State: achatamento de statecharts SCXML com histórico e regiões paralelas, validado contra um oráculo de execução.</p><span class="v">NASA Formal Methods 2027</span></article>
+    <article class="line"><span class="st">Em preparação · periódico</span><h3>Máquinas de estado componíveis e garantias de tipo</h3><p>Limites das garantias de transição em nível de tipo em máquinas de estado componíveis: estudo de caso em malha fechada em Haskell.</p><span class="v">Métodos formais e programação funcional</span></article>
+    <article class="line"><span class="st">Em preparação · periódico</span><h3>Segurança de transição em compilação versus teste exaustivo</h3><p>Comparação experimental entre Haskell, C e C++ em máquinas de estados finitos componíveis.</p><span class="v">Engenharia de software experimental</span></article>
+    <article class="line"><span class="st">Em preparação · periódico</span><h3>Acessibilidade funcional por teclado na web com Q-learning</h3><p>Agentes de aprendizado por reforço para avaliar a navegação por teclado em páginas web.</p><span class="v">Universal Access in the Information Society</span></article>
+    <article class="line"><span class="st">Em preparação · periódico</span><h3>Predição do estado FAMACHA em ovinos</h3><p>Uma abordagem LSTM multitarefa para prever a resiliência de ovinos a infecções parasitárias a partir de registros de manejo, com validação agrupada por animal e temporal.</p><span class="v">IA aplicada às Ciências Agrárias</span></article>
+  </div>
+</div></section>
+
+<section class="band lab"><div class="in two">
+  <div>
+    <span class="kicker">Governor</span>
+    <h2>Produtos que saem do laboratório</h2>
+    <ul class="list">
+      <li><a href="https://governor.ltd/products/gph"><h3>gPh</h3><p>Pedais, amps e gabinetes em tempo real no celular.</p></a></li>
+      <li><a href="https://governor.ltd/products/vph"><h3>Voice Studio</h3><p>Afinação automática e efeitos de voz ao vivo.</p></a></li>
+      <li><a href="https://governor.ltd/products/harpa-crista"><h3>Harpa Cristã Cifrada</h3><p>O hinário oficial, na palma da mão.</p></a></li>
+      <li><a href="https://governor.ltd/products/direct-framework"><h3>Direct Framework</h3><p>Sites rápidos com CMS, prontos para buscadores e agentes de IA.</p></a></li>
+      <li><a href="https://governor.ltd/products/aml"><h3>AML</h3><p>A linguagem da Governor para desenvolvimento guiado por IA.</p></a></li>
+      <li><a href="https://github.com/motaoliveiraufpr/emote"><h3>BACRE-I / emote</h3><p>Bateria computadorizada de reconhecimento de emoções com estímulos multimodais e rastreamento ocular.</p></a></li>
+      <li><a href="https://github.com/motaoliveiraufpr/CFCStress"><h3>CFCStress</h3><p>Aplicativo WearOS para monitorar estresse e ansiedade de condutores em formação.</p></a></li>
+    </ul>
+  </div>
+  <div>
+    <span class="kicker">Produção científica</span>
+    <h2>Pesquisas publicadas</h2>
+    <ul class="list">
+      <li><a href="https://governor.ltd/research/multimodal-emotion-recognition-children"><h3>A Computerized Multimodal Battery for Emotion Recognition and Visual Attention Assessment in School-Aged Children <span class="role main">Autor principal</span></h3><p>ICEIS 2026 · Benidorm</p></a></li>
+      <li><a href="https://governor.ltd/research/smartwatch-driver-stress-anxiety"><h3>A Smartwatch-Based Approach to Support and Analysis of Driver Stress and Anxiety <span class="role main">Autor principal</span></h3><p>WEBIST 2025 · Marbella</p></a></li>
+      <li><a href="https://governor.ltd/research/gcn-obstetric-hospitalization-flows"><h3>Graph Convolutional Networks for Temporal Vulnerability Classification in Obstetric Hospitalization Flows from SUS</h3><p>SIBGRAPI 2026</p></a></li>
+      <li><h3>Social Cognition and Executive Functions in Preterm and Term Birth Schoolchildren <span class="role main">Autor principal</span></h3><p>Revista Argentina de Ciencias del Comportamiento, v. 15, 2023</p></li>
+      <li><h3>StateQTest: Coverage-Driven Test Sequence Generation from Statecharts via Finite State Machines and Q-Learning <span class="role co">Coautor</span></h3><p>IFIP ICTSS 2026 · 38th International Conference on Testing Software and Systems</p></li>
+    </ul>
+    <p class="sub">Também em coautoria</p>
+    <ul class="list">
+      <li><h3>HPNet: Detecting Human Parts in the Wild</h3><p>Brazilian Journal of Development, 2021</p></li>
+      <li><h3>Rastreamento ocular na avaliação de reconhecimento de emoções</h3><p>Revista Iberoamericana de Neuropsicología, 2021</p></li>
+      <li><h3>Summarizing Driving Behavior to Support Driver Stress Analysis</h3><p>IEEE FG 2020 · Buenos Aires</p></li>
+      <li><h3>Automatic Detection of Lupus Butterfly Malar Rash Based on Transfer Learning</h3><p>WVC 2020</p></li>
+      <li><h3>Instrumentos para avaliação da percepção emocional</h3><p>Jornal Paranaense de Pediatria, 2020</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band"><div class="in code">
+  <div>
+    <span class="kicker">GitHub</span>
+    <h2 id="gh-h">Cada traço é uma contribuição.</h2>
+    <dl class="stats" id="stats"></dl>
+  </div>
+  <div>
+    <figure class="fig" style="margin:0" aria-label="Contribuições públicas no GitHub por ano"><canvas id="cv"></canvas><div class="tip" id="tip"></div></figure>
+    <ul class="bars" id="bars"></ul>
+    <p class="muted" style="font-size:13px;margin-top:10px">Cada bloco é um repositório próprio, contado pela linguagem principal.</p>
+  </div>
+</div></section>
+
+<div class="stripe"></div>
+
+<section class="band"><div class="in">
+  <span class="kicker">Currículo Lattes</span>
+  <h2>Projetos coordenados e atuação</h2>
+  <ul class="projects">
+    <li><h3>Reconhecimento de imagem na web e descrição por áudio</h3><p>2016 · Descrição colaborativa de imagens para apoiar pessoas com deficiência visual.</p></li>
+    <li><h3>Raspberry Pi em prol da acessibilidade e educação</h3><p>2016 · Microcomputadores de baixo custo para educação e inclusão.</p></li>
+    <li><h3>Acessibilidade computacional por meio de teclado adaptado</h3><p>2017 · Teclado acessível em braille para pessoas com deficiência visual.</p></li>
+    <li><h3>Análise de conteúdos genéricos em ambientes virtuais de aprendizagem</h3><p>2017 · Recomendação de conteúdo personalizado a partir de grandes volumes de dados.</p></li>
+    <li><h3>Análise de dados para padronização de perfil</h3><p>2017 · Perfis a partir de bases de informação para ações preventivas.</p></li>
+    <li><h3>Professor tutor, UFSC</h3><p>2017 · Iniciação científica com informática e robótica na escola Maria Garcia Perssi, Araranguá (SC).</p></li>
+  </ul>
+</div></section>
+
+<footer><div class="in">
+  <a class="gov" href="https://www.governor.ltd"><span class="mark" aria-hidden="true"><i style="height:22px;background:#04f"></i><i style="height:17px;background:#00b359"></i><i style="height:12px;background:#ffa800"></i><i style="height:17px;background:#fa0064"></i><i style="height:22px;background:#6818f8"></i></span>Governor</a>
+  <nav>
+    <a href="https://github.com/motaoliveiraufpr">GitHub</a>
+    <a href="http://lattes.cnpq.br/9615643751823253">Lattes</a>
+    <a href="https://orcid.org/0000-0001-7943-268X">ORCID</a>
+    <a href="mailto:contato@governor.ltd">Contato</a>
+  </nav>
+</div></footer>
+
+<script>
+const DAYS=[["2019-07-08",6],["2019-07-18",1],["2019-07-23",2],["2024-04-16",1],["2025-02-01",4],["2025-02-02",10],["2025-03-11",1],["2025-03-12",2],["2025-03-20",8],["2025-03-21",5],["2025-03-24",5],["2026-02-24",9],["2026-08-30",2],["2026-09-02",8]];
+const LANGS=[["TeX",3],["Jupyter Notebook",2],["Python",1],["Elixir",1],["Java",1],["C#",1],["HTML",1]];
+const REPOS=13;
+const total=DAYS.reduce((s,d)=>s+d[1],0), rec=DAYS.reduce((a,b)=>b[1]>a[1]?b:a);
+const fmt=d=>d.split("-").reverse().join("/");
+document.getElementById("gh-h").textContent=total+" contribuições públicas em "+DAYS.length+" dias.";
+document.getElementById("stats").innerHTML=[[REPOS,"repositórios próprios"],[DAYS.length,"dias com contribuições"],[rec[1],"no dia recorde, "+fmt(rec[0])],[new Set(DAYS.map(d=>d[0].slice(0,4))).size,"anos com atividade"]].map(([n,t])=>`<div><dt>${t}</dt><dd>${n}</dd></div>`).join("");
+document.getElementById("bars").innerHTML=LANGS.map(([l,n])=>`<li><span>${l}</span><span class="b">${"<i></i>".repeat(n)}</span><span>${n}</span></li>`).join("");
+const cv=document.getElementById("cv"),tip=document.getElementById("tip"),ctx=cv.getContext("2d");
+const years=[2019,2020,2021,2022,2023,2024,2025,2026];let boxes=[];
+function draw(){const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,r.width,r.height);
+ const cw=r.width/years.length,s=7,g=2,cols=Math.max(1,Math.floor((cw-12)/(s+g)));boxes=[];
+ ctx.font="12px Poppins,Arial";years.forEach((y,i)=>{const x0=i*cw;ctx.fillStyle="#8c8c8c";ctx.fillText(y,x0,r.height-6);let k=0;
+  DAYS.filter(d=>+d[0].slice(0,4)===y).forEach(d=>{for(let c=0;c<d[1];c++){const cx=x0+(k%cols)*(s+g),cy=r.height-28-Math.floor(k/cols)*(s+g)-s;ctx.fillStyle=y===2026?"#fff":"#8c8c8c";ctx.fillRect(cx,cy,s,s);boxes.push([cx,cy,s,d]);k++}})})}
+cv.addEventListener("mousemove",e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,h=boxes.find(b=>x>=b[0]&&x<=b[0]+b[2]&&y>=b[1]&&y<=b[1]+b[2]);
+ if(h){tip.style.display="block";tip.style.left=Math.min(x+12,r.width-140)+"px";tip.style.top=(y-30)+"px";tip.textContent=h[3][1]+" contribuições em "+fmt(h[3][0])}else tip.style.display="none"});
+cv.addEventListener("mouseleave",()=>tip.style.display="none");
+addEventListener("resize",draw);draw();
+</script>
+</body>
+</html>

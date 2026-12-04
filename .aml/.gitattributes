@@ -1,0 +1,2 @@
+# AML v3: union merge keeps both sides' records; duplicates resolve by rev on load (aml.md §2)
+graph.jsonl merge=union

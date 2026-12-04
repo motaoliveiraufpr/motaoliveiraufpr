@@ -1,0 +1,10 @@
+aml_version: "3.3.0"
+conformance: "full"
+language: "pt-BR"
+project: "organizacao_github"
+msp_lexicon: {}
+store:
+  url: ""
+  project: ""
+  token_env: "AML_TOKEN"
+  trunk: "main"
